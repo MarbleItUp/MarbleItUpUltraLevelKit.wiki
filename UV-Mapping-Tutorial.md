@@ -6,7 +6,7 @@ Each vertex has a U and V pair of coordinates, like it has X, Y and Z coordinate
 Good UV mapping can look really stylish, and bad mapping can make the map look buggy.
 
 ### Tutorial Breakdown 
-To start, open the scene UV Mapping found under `Assets/Marble It Up Ultra/Scenes/Tutorial Levels`.
+To start, open the scene UV Mapping found under `Assets/Scenes/Tutorial Levels`.
 
 Here we have a complete level, but oh dear- the UVs are all misaligned!
 
