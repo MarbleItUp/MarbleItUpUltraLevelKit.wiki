@@ -126,7 +126,7 @@ Finally, we can apply materials to the ramp the same way we applied the bounce m
 
 <p align="center"> <img width="400" height="239" src="https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/64559457/82cd6154-4c31-4446-b577-b6482817c88f"> </p>
 
-### Best Practices
+## Best Practices
 
 All level objects, except for the Main Camera, are split across four "folders" in the scene hierarchy. Each of these folders is marked by an empty GameObject, placed at position `0, 0, 0`. To place a level object in the relevant "folder," simply drag and drop it ontop of the "folder" in the scene hierarchy.
 
