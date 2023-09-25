@@ -1,7 +1,7 @@
 ***
 Included with the Marble It Up! Ultra Level Kit are several tutorial scenes intended to introduce the user to the basics of MIU level editing. Follow this document to learn how to create and export MIU levels!
 
-After importing the level kit package into your Unity project, the tutorial scenes can be found in the project in `Assets/Marble It Up Ultra/Scenes/Tutorial Levels`. Open the scene "Object Placement" to get started.
+After importing the level kit package into your Unity project, the tutorial scenes can be found in the project in `Assets/Scenes/Tutorial Levels`. Open the scene "Object Placement" to get started.
 <p align="center"> <img width="251" height="131" src="https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/64559457/962e9635-1c35-4b22-9bf8-3b199b85e719"> </p>
 
 In Unity, you can look around the 3D view by holding right click and moving the mouse. You can navigate around the 3D view by holding right click and using WASD to move horizontally and QE to move vertically. Hold Shift to move faster.
