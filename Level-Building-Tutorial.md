@@ -1,5 +1,4 @@
 ***
-# Level Kit Tutorial Scenes
 Included with the Marble It Up! Ultra Level Kit are several tutorial scenes intended to introduce the user to the basics of MIU level editing. Follow this document to learn how to create and export MIU levels!
 
 After importing the level kit package into your Unity project, the tutorial scenes can be found in the project in `Assets/Marble It Up Ultra/Scenes/Tutorial Levels`. Open the scene "Object Placement" to get started.
