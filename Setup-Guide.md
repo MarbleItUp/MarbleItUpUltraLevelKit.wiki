@@ -8,7 +8,7 @@ Navigate to https://unity.com/download and download Unity Hub for your operating
 
 ### Unity Editor
 
-Once Unity Hub is installed, navigate to https://unity.com/releases/editor/archive and download the `Unity 2020.X` editor using the "Unity Hub" button. This should begin the installation process inside of Unity Hub. At the time of writing, the latest version is `Unity 2020.3.48`.
+Once Unity Hub is installed, navigate to https://unity.com/releases/editor/archive and download the `Unity 2020.X` editor using the "Unity Hub" button. This should begin the installation process inside of Unity Hub. At the time of writing, version `Unity 2020.3.48` is guaranteed to work.
 
 ### Unity Project
 
