@@ -38,7 +38,7 @@ Lighting will only be baked on objects marked as `Static` in the inspector. Dyna
 
 > Why is my level covered in garbage lighting data?
 
-It is possible that some meshes do not have Lightmap UVs. To fix this, click the `Lightmap UVs` button in the ProBuilder window.
+It is possible that some meshes do not have Lightmap UVs. To fix this, click the `Lightmap UVs` button in the ProBuilder window and regenerate the lighting.
 
 ![uv2](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/05c547b4-875b-4898-929b-2fd982a67520)
 
