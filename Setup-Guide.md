@@ -24,7 +24,7 @@ Go to `Edit -> Project Settings -> Quality` and change `Shadows` to `Disable Sha
 
 Go to `Edit -> Project Settings -> Player -> Other Settings` and change `Lightmap Encoding` to `Normal Quality`.
 
-This may seem counterintuitive, but these settings will result in a better image when baking lightmaps later on.
+This may seem counterintuitive, but these settings will result in a better image when baking [lightmaps](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/wiki/Lightmap-Settings) later on.
 
 ![project_settings](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/09395cb0-84e8-4528-9875-98958083fadc)
 
