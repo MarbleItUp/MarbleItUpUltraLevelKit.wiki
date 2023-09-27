@@ -1,6 +1,6 @@
-# Step 1: Install Unity
-
 Marble It Up! Ultra level files are created using the Unity editor. Below is a quick guide to getting the program up and running.
+
+# Step 1: Install Unity
 
 ### Unity Hub
 
