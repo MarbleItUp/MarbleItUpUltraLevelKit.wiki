@@ -46,4 +46,9 @@ It is possible that some meshes do not have Lightmap UVs. To fix this, click the
 
 For very large levels, generating lightmaps may result in multiple textures such as `Lightmap-1`, `Lightmap-2`, `Lightmap-3`, etc. This means the first lightmap texture ran out of space, which is undesirable since the game will only use `Lightmap-0` textures.
 
-To fix this, either increase `Max Lightmap Size` to a larger value or decrease `Lightmap Resolution` to a lower value. 
+To fix this, either increase `Max Lightmap Size` to a larger value or decrease `Lightmap Resolution` to a lower value.
+
+> How do I bake lightmaps on movers?
+
+It is possible to generate lightmaps on movers, which can be desirable if the mover is particularly large and casts shadows on itself. 
+This is done by marking the mover as `Static` then proceeding to generate lightmaps. When the lightmaps are baked, unmark the movers as `Static`. The lightmaps are still baked, so there is no dynamic lighting. It is recommended to move the movers away from other geometry so that a moving component does not cast shadows unnaturally on a static component, or vice-a-versa.
