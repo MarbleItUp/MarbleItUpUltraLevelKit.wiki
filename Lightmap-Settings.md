@@ -51,4 +51,6 @@ To fix this, either increase `Max Lightmap Size` to a larger value or decrease `
 > How do I bake lightmaps on movers?
 
 It is possible to generate lightmaps on movers, which can be desirable if the mover is particularly large and casts shadows on itself. 
-This is done by marking the mover as `Static` then proceeding to generate lightmaps. When the lightmaps are baked, unmark the movers as `Static`. The lightmaps are still baked, so there is no dynamic lighting. It is recommended to move the movers away from other geometry so that a moving component does not cast shadows unnaturally on a static component, or vice-a-versa.
+This is done by marking the mover as `Static` then proceeding to generate lightmaps. When the lightmaps are baked, unmark the movers as `Static`.
+
+Note that the lightmaps are still baked and there is no dynamic lighting. It is recommended to move the movers away from other geometry when baking the lightmaps, so that a moving object does not cast shadows unnaturally on a static component, or vice-a-versa.
