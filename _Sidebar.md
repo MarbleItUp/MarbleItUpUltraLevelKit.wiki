@@ -1,4 +1,3 @@
-**Start Here**
 * [Setup Guide](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/wiki/Setup-Guide)
 
 **Tutorials**
