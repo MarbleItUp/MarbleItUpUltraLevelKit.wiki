@@ -20,7 +20,7 @@ If you try to export your level immediately after generating lightmaps, it will 
 
 Lightmap textures are saved in a folder alongside the scene file. There are two textures that get packed into the level file: a light texture, and a shadowmask texture.
 
-Select `Lightmap-0_comp_light` and besides the `General` tab and select the computer icon tab. Check the box to override the lightmap settings for PC and change its `Format` to `RGBA Crunched DXT5`.
+Select `Lightmap-0_comp_light` and besides the `General` tab and select the computer icon tab. Check the box for `Override for PC...` and change the `Format` to `RGBA Crunched DXT5`.
 
 Repeat the above for `Lightmap-0_comp_shadowmask` and change its `Format` to `RGB Crunched DXT1`.
 
