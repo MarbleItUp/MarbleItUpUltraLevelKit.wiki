@@ -14,7 +14,7 @@ Once Unity Hub is installed, navigate to https://unity.com/releases/editor/archi
 
 After installing the editor, you will need to create a 3D project. It can be named anything!
 
-![create_project](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/fbf9f37f-d801-427b-a228-4d4143f1c5b7)
+![create_project](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/3783ef8c-9a40-4b54-9531-c84cbcc4f75a)
 
 ### Project Settings
 
@@ -26,7 +26,7 @@ Go to `Edit -> Project Settings -> Player -> Other Settings` and change `Lightma
 
 This may seem counterintuitive, but these settings will result in a better image when baking [lightmaps](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/wiki/Lightmap-Settings) later on.
 
-![project_settings](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/09395cb0-84e8-4528-9875-98958083fadc)
+![project_settings](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/626236f8-5738-4147-9e31-e534f16f353d)
 
 # Step 2: Install Required Packages
 
@@ -34,11 +34,11 @@ Before the Level Kit can be used, there are a few packages to manage in the Pack
 
 First, **uninstall the** `Timeline` **package since it causes compile errors with the Level Kit.**
 
-![uninstall_package](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/e8328948-d897-4555-aba1-ded169e7e67e)
+![uninstall_package](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/fab3048b-ff94-4434-a55b-e99c89b5a1f9)
 
 Next, click the top-left dropdown, select `Unity Registry`, and install the package named `ProBuilder`.
 
-![package_all](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/2ba116c7-d465-4e13-827a-7e40394efb9d)
+![package_all](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/f8e6b7ca-013e-4100-8245-546a05fbd7a7)
 
 Although not required, it is recommended to also install ProGrids -- unfortunately, this package is hidden by default.
 
@@ -52,7 +52,7 @@ Download the latest Level Kit package from the [releases](https://github.com/Mar
 
 In the Unity editor, go to `Assets -> Import Package -> Custom Package...` and select the Level Kit package.
 
-![import_package](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/d0c8c2f9-f480-4e89-9aa1-c3b0b53240f2)
+![import_package](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/82efa15f-df2a-45f5-8529-b1bd26eb9082)
 
 In the Import window, select `Import` with all assets checked. This process may take a few minutes.
 
