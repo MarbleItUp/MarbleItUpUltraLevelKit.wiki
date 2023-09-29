@@ -30,15 +30,17 @@ This may seem counterintuitive, but these settings will result in a better image
 
 # Step 2: Install Required Packages
 
-Before the Level Kit can be used, ProBuilder must be installed using the Package Manager.
+Before the Level Kit can be used, there are a few packages to manage in the Package Manager, found at `Window -> Package Manager`.
 
-Go to `Window -> Package Manager`, click the top-left dropdown, and select `Unity Registry`.
+First, **uninstall the** `Timeline` **package since it causes compile errors with the Level Kit.**
 
-Scroll down and install the package named `ProBuilder`.
+![uninstall_package](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/e8328948-d897-4555-aba1-ded169e7e67e)
 
-![package_all](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/09482f79-2fe2-40d4-9b8e-7a0e1cac23c9)
+Next, click the top-left dropdown, select `Unity Registry`, and install the package named `ProBuilder`.
 
-Although not required, it is recommended to also install ProGrids -- unfortunately, this package is much more hidden.
+![package_all](https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/4633541/2ba116c7-d465-4e13-827a-7e40394efb9d)
+
+Although not required, it is recommended to also install ProGrids -- unfortunately, this package is hidden by default.
 
 Go to `Edit -> Project Settings -> Package Manager -> Advanced Settings` and check `Enable Preview Packages`.
 
