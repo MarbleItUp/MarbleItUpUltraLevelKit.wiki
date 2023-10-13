@@ -102,8 +102,7 @@ Box Project is just a projection, so sometimes geometry needs cleaning up after 
 3. Note how the trims are still not aligned. Using edge select mode, select the short edge of the distorted trims.
 4. Move the edge up and down until the UV becomes rectangular and the trims are aligned.
 
-<p align="center"> <img width="540" height="540" src="https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/64559016/cb3584a8-58c1-47a5-9c66-f674cc01f8cb"> </p>
-
+<p align="center"> <img width="540" height="540" src="https://github.com/MarbleItUp/MarbleItUpUltraLevelKit/assets/64559016/3b056aa4-0b33-4763-9a9e-fb07bd3012a3"> </p>
 
 **Note** - Planar project is like box project, but projects from the normal of the face. It has its uses, but generally speaking for Marble It Up! level editing Box Project is almost always the way to go.
 
